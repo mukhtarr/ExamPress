@@ -1,0 +1,6 @@
+{
+  "name": "ExamPress — Question Paper Studio",
+  "description": "Design question paper templates, manage question banks, generate multiple non-overlapping question paper sets, edit inline, and export to PDF and DOCX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
